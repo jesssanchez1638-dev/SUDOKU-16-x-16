@@ -1,4 +1,4 @@
-@@ -0,0 +1,225 @@
+
 # Sudoku 16×16 con BFS y DFS
 
 La resolución de Sudoku a tableros de **16 × 16**, mediante búsqueda no informada en
