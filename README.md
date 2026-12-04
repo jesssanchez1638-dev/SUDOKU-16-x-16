@@ -1,5 +1,7 @@
 
 # Sudoku 16×16 con BFS y DFS
+Juárez Martínez Gabriel Alejandro 
+Sánchez Pérez Jessica Maylin
 
 La resolución de Sudoku a tableros de **16 × 16**, mediante búsqueda no informada en
 anchura (**BFS**) y en profundidad (**DFS**). La actividad registra los
